@@ -7,4 +7,5 @@ Useful links:
 
 Related repos:
 
+* [the-incredible-pytorch](https://github.com/ritchieng/the-incredible-pytorch)
 * [Deepchem](https://github.com/deepchem)
