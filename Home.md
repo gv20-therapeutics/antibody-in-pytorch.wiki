@@ -7,4 +7,5 @@ Useful links:
 
 Related repos:
 
+* [Deepchem](https://github.com/deepchem)
 * [name](link)
